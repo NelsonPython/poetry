@@ -42,7 +42,7 @@ The sun is up
 
 Why aren’t you?
 
-***Pen name:**  Nelson Lee is a combination of **Nelson**, NASA Mars rover tester & AI explainer by day, feline-fascinated poet by night and **Lee** artist and costume designer.  We are married with three queenly cats.*
+*Pen name, **Nelson Lee**, is a combination of **Nelson**, NASA Mars rover tester & AI explainer by day, feline-fascinated poet by night and **Lee** artist and costume designer.  We are married with three queenly cats.*
 
 ---
 
