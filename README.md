@@ -42,7 +42,7 @@ The sun is up
 
 Why aren’t you?
 
-Pen name:  Nelson Lee, former NASA Mars rover tester & critical infrastructure cybersecurity strategist by day. Feline-fascinated poet by night.
+**Pen name:**  Nelson Lee, former NASA Mars rover tester & critical infrastructure cybersecurity strategist by day. Feline-fascinated poet by night.
 
 ---
 
