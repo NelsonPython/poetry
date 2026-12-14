@@ -2,7 +2,9 @@
 
 <img src="images/the_sun_is_up.jpeg">
 
-## Untitled (poem), [Meowing Mouse Magazine](https://sites.google.com/meowingmouse.com/meowingmousemag/home)
+## Untitled (poem) 
+
+*By Nelson Lee, published in Issue 1 of [Meowing Mouse Magazine](https://sites.google.com/meowingmouse.com/meowingmousemag/home)*
 
 The sun is up.
 
