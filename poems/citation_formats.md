@@ -17,7 +17,7 @@ APA uses sentence case for titles (only capitalizing the first word and proper n
 
 - In-Text Citation: (Nelson, 1997, p. 153)
 
-### Chicago Style (17th Edition — Notes & Bibliography)
+### Chicago Style (17th Edition)
 
 Chicago is commonly used in history and literature. It uses footnotes/endnotes alongside a bibliography.
 
@@ -27,7 +27,7 @@ Chicago is commonly used in history and literature. It uses footnotes/endnotes a
 
 1. Stacy Nelson, "Polished Rocks," in *The Promise of Tomorrow* (Owings Mills, MD: The National Library of Poetry, 1997), 153.
 
-### Curriculum Vitae (CV) / Creative Writing Resume
+### Curriculum Vitae (CV)
 
 On a CV, you list your own work under a Publications or Selected Publications heading. Because your name is already at the top of the CV, you omit it from the entry and include the award recognition.
 
