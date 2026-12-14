@@ -5,15 +5,15 @@
 
 MLA (Modern Language Association) citation formatting is a standardized system used primarily in the humanities to credit sources and format academic papers.  MLA places the poem title in quotation marks, italicizes the anthology title, and uses "p." for a single page.
 
-- Works Cited: Nelson, Stacy. "Polished Rocks." The Promise of Tomorrow, The National Library of Poetry, 1997, p. 153.
+- Works Cited: Nelson, Stacy. "Polished Rocks." *The Promise of Tomorrow*, National Library of Poetry, 1997, p. 153.
 
-- In-Text Citation:(Nelson 153)
+- In-Text Citation: (Nelson 153)
 
  ### APA Style (7th Edition)
 
 APA uses sentence case for titles (only capitalizing the first word and proper nouns), places the publication year right after the author, and lists the page number in parentheses after the book title.
 
-- Reference List:  Nelson, S. D. (1997). Polished rocks. In [E. Editor] (Ed.), The promise of tomorrow (p. 153). The National Library of Poetry.
+- Reference List:  Nelson, S. D. (1997). Polished rocks. In *The Promise of Tomorrow* (p. 153). The National Library of Poetry.
 
 - In-Text Citation: (Nelson, 1997, p. 153)
 
@@ -21,17 +21,17 @@ APA uses sentence case for titles (only capitalizing the first word and proper n
 
 Chicago is commonly used in history and literature. It uses footnotes/endnotes alongside a bibliography.
 
-- Bibliography:  Nelson, Stacy. "Polished Rocks." In The Promise of Tomorrow, 153. Owings Mills, MD: The National Library of Poetry, 1997.
+- Bibliography:  Nelson, Stacy. "Polished Rocks." In *The Promise of Tomorrow*, 153. Owings Mills, MD: The National Library of Poetry, 1997.
 
 - Footnote:
 
-1. Stacy Nelson, "Polished Rocks," in The Promise of Tomorrow, (Owings Mills, MD: The National Library of Poetry, 1997), 153.
+1. Stacy Nelson, "Polished Rocks," in *The Promise of Tomorrow* (Owings Mills, MD: The National Library of Poetry, 1997), 153.
 
 ### Curriculum Vitae (CV) / Creative Writing Resume
 
 On a CV, you list your own work under a Publications or Selected Publications heading. Because your name is already at the top of the CV, you omit it from the entry and include the award recognition.
 
-- "Polished Rocks." The Promise of Tomorrow, The National Library of Poetry, 1997, p. 153. (Recipient, Editor's Choice Award for Outstanding Achievement)
+- "Polished Rocks." *The Promise of Tomorrow*, The National Library of Poetry, 1997, p. 153. (Recipient, Editor's Choice Award for Outstanding Achievement)
 
 
 Get automated APA, MLA, and Chicago-style citations without having to leave a web page.
