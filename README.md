@@ -42,7 +42,7 @@ The sun is up
 
 Why aren’t you?
 
-***Pen name:**  Nelson Lee is a combination of **Nelson**, former NASA Mars rover tester & critical infrastructure cybersecurity strategist by day and feline-fascinated poet by night and **Lee** artist and costume designer.*
+***Pen name:**  Nelson Lee is a combination of **Nelson**, former NASA Mars rover tester & critical infrastructure cybersecurity strategist by day and feline-fascinated poet by night and **Lee** artist and costume designer.  We are married and have three curious cats.*
 
 ---
 
