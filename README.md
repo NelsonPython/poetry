@@ -1,31 +1,46 @@
 # Poetry
 
-Pen name:  Nelson Lee
+Pen name:  Nelson Lee, former NASA Mars rover tester & critical infrastructure cybersecurity strategist by day. Feline-fascinated poet by night.
 
 Untitled (poem), [Meowing Mouse Magazine](https://sites.google.com/meowingmouse.com/meowingmousemag/home)
 
-Untitled
-Nelson Lee
 The sun is up
+
 Why aren’t you?
+
 We have lots to do.
+
 First, breaking our fast
+
 with morning repast
+
 tuna and shrimp should last us ‘til noon.
+
 Next we’ll lounge poolside engrossed
+
 with birds and bugs and soon
+
 a stroll through the garden,
+
 a roll in the grass,
+
 a nap with one eye open
+
 hoping to spy a lizard or a fly.
+
 Then off to sprawl under your favorite chair
+
 without a care
+
 or laze by the pool
+
 or sleep on the stool
+
 your studio.
+
 Oh! Where do we go next?
+
 The sun is up
+
 Why aren’t you?
-About Nelson Lee
-Former NASA Mars rover tester & critical infrastructure cybersecurity strategist by
-day. Feline-fascinated poet by night.
+
