@@ -44,6 +44,9 @@ Why aren’t you?
 
 *Pen name, **Nelson Lee**, is a combination of **Nelson**, NASA Mars rover tester & AI explainer by day, feline-fascinated poet by night and **Lee** artist and costume designer.  We are married with three queenly cats.*
 
+MeowingMouse Magazine was founded by Ria Mavinkurve as a creative outlet for those who don't get to work in the arts full time.  Based in the San Francisco Bay Area, MeowingMouse accepts submissions from all over the world--from all ages and backgrounds.  Check out the first issue at [Meowing Mouse Magazine](https://sites.google.com/meowingmouse.com/meowingmousemag/home).
+
+
 ---
 
 *Copyright 2026 Stacy D. Nelson.  All rights reserved.*
