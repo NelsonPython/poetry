@@ -1,7 +1,5 @@
 # Poetry
 
-Pen name:  Nelson Lee, former NASA Mars rover tester & critical infrastructure cybersecurity strategist by day. Feline-fascinated poet by night.
-
 Untitled (poem), [Meowing Mouse Magazine](https://sites.google.com/meowingmouse.com/meowingmousemag/home)
 
 The sun is up
@@ -44,3 +42,8 @@ The sun is up
 
 Why aren’t you?
 
+Pen name:  Nelson Lee, former NASA Mars rover tester & critical infrastructure cybersecurity strategist by day. Feline-fascinated poet by night.
+
+---
+
+*Copyright 2026 Stacy D. Nelson.  All rights reserved*
