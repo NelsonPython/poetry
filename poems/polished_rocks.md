@@ -26,5 +26,9 @@ Then, disappear into the sea.
 
 ---
 
+"Polished Rocks" — The Promise of Tomorrow Poetry Anthology, Editor's Choice Award for Outstanding Achievement, The National Library of Poetry, 1997, p. 153.
+
+"Polished Rocks" — Echoes From the Silence Poetry Anthology, Editor Shirley J. Mikkelson, Vol. XII, 1996, p. 15.
+
 Copyright 1997 Stacy D. Nelson.  All rights reserved.
 
