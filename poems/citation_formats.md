@@ -25,7 +25,7 @@ Chicago is commonly used in history and literature. It uses footnotes/endnotes a
 
 - Footnote:
 
-	1. Stacy Nelson, "Polished Rocks," in The Promise of Tomorrow, (Owings Mills, MD: The National Library of Poetry, 1997), 153.
+1. Stacy Nelson, "Polished Rocks," in The Promise of Tomorrow, (Owings Mills, MD: The National Library of Poetry, 1997), 153.
 
 ### Curriculum Vitae (CV) / Creative Writing Resume
 
