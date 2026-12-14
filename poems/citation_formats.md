@@ -32,7 +32,3 @@ Chicago is commonly used in history and literature. It uses footnotes/endnotes a
 On a CV, you list your own work under a Publications or Selected Publications heading. Because your name is already at the top of the CV, you omit it from the entry and include the award recognition.
 
 - "Polished Rocks." *The Promise of Tomorrow*, The National Library of Poetry, 1997, p. 153. (Recipient, Editor's Choice Award for Outstanding Achievement)
-
-
-Get automated APA, MLA, and Chicago-style citations without having to leave a web page.
-Free Citation Generator
