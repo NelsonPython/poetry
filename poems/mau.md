@@ -1,10 +1,9 @@
-[![](../../menu/menu_images/enne.png)](../../idiomas_es.php) [![](../../menu/menu_images/globe.png)](../essays.php)
 
 # Adóptame, por favor
 
 Mi esposa y yo tenemos dos gatos. Un gato se llama “Mimsy” y la otra “Mau Mau”.
 
-![Nuestro gatos](images/gatos/nuestro_gatos.png)
+![Nuestro gatos](images/nuestro_gatos.jpg)
 
 Cuando Mimsy era una gatita, la encontró en el compartimento del motor de un camión. Creemos que su madre había muerto y que ella tenía frio, así que se arrastró adentro para calentarse. Cuando el camionero volvió a su camión, escuchó maullidos desde el compartimento. Lo abrió, la salvó y la llevó al hospital de animales frente al lugar donde había aparcado. La veterinaria nos llamó y la adoptamos. Era tan pequeña que cabía en una de mis manos.
 
@@ -14,4 +13,4 @@ Las personas de la tienda habían llamado a esta gatita, “Pearl”, pero mi es
 
 Por si acaso tenía curiosidad, el nombre, Mimsy, es de una poema de Lewis Carroll llamado “Jabberwocky”. Este poema tiene solo palabras ficticias. La palabra “mimsy” aparece en el verso “All mimsy were the borogoves.” En inglés, no existen las palabras “mimsy” ni “borogoves”.
 
-![Mau de Egipto](images/gatos/11_egypt_mau.png)
+![Mau de Egipto](images/11_egypt_mau.jpg)
