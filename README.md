@@ -1,6 +1,6 @@
 # Poetry
 
-<img src="images/the_sun_is_up.jpeg">
+<img src="poems/images/the_sun_is_up.jpeg">
 
 ## Untitled (poem)
 
