@@ -55,6 +55,8 @@ MeowingMouse Magazine was founded by Ria Mavinkurve as a creative outlet for tho
 
 ---
 
+## Publications
+
 - **"Forbidden"** — *Arch and Quiver Poetry Anthology*, Editor Tanisha Jackland, 2006, p. 52.
 - **"Dunes"** — *America at the Millennium Poetry Anthology*, The National Library of Poetry, 1999.
 - **"Storm"** — *A Picture of Elegance Poetry Anthology*, Editor's Choice Award for Outstanding Achievement, The National Library of Poetry, 1998, p. 187.
