@@ -12,7 +12,7 @@ Las personas de la tienda habían llamado a esta gatita, “Pearl”, pero mi es
 
 Por si acaso tenía curiosidad, el nombre, Mimsy, es de una poema de Lewis Carroll llamado “Jabberwocky”. Este poema tiene solo palabras ficticias. La palabra “mimsy” aparece en el verso “All mimsy were the borogoves.” En inglés, no existen las palabras “mimsy” ni “borogoves”.
 
-![Mau de Egipto](images/11_egypt_mau.jpg)
+![Mau de Egipto](images/11_egypt_mau.png)
 
 ---
 
@@ -44,7 +44,7 @@ Por si acaso tenía curiosidad, el nombre, Mimsy, es de una poema de Lewis Carro
 <img src="images/09_cell.png" width=50%>
 宠物店的人叫这只小猫 “珍珠”, 但是我太太很喜欢名字 ＂毛毛＂。
 
-![Mau de Egipto](images/11_egypt_mau.jpg)
+![Mau de Egipto](images/11_egypt_mau.png)
 我想大家都很高兴。我给小猫取名为 “毛毛是棕榈泉的珍珠”。
 
 <img src="images/10_home.png" width=50%>
