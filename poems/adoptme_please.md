@@ -17,6 +17,7 @@ Por si acaso tenía curiosidad, el nombre, Mimsy, es de una poema de Lewis Carro
 
 ---
 
+# 请问你可以领养我吗？
 
 <img src="images/01_MZ_in_truck.png" width=50%>
 咪咪是小猫的时候,她是在一辆卡车的发动机舱里被发现的。我们想她的妈妈已经死了。她又害怕又很冷，只想找个地方暖和一下。
