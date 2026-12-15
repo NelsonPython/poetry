@@ -64,5 +64,11 @@ Why aren’t you?
 
 ---
 
+## Prose
+
+- **[Adopt Me, Please](adopt_please.md)** - Spanish and Chinese Translations
+
+---
+
 *Copyright 2026 Stacy D. Nelson.  All rights reserved.*
 
